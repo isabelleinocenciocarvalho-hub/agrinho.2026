@@ -1,1 +1,258 @@
 
+/* ESTILO BASE - Tema: amarelo, vermelho, dourado (calor do sol) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #fff7e6 0%, #ffe5b4 100%);
+    color: #3b2a1f;
+    line-height: 1.5;
+    font-size: 100%;
+    transition: all 0.3s ease;
+}
+
+/* Botão de acessibilidade fixo */
+.acessibilidade {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #d45500;
+    border-radius: 50px;
+    padding: 8px 15px;
+    display: flex;
+    gap: 10px;
+    z-index: 1000;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.acessibilidade button {
+    background-color: #ffcc00;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: 0.2s;
+}
+
+.acessibilidade button:hover {
+    background-color: #ff9900;
+    transform: scale(1.05);
+}
+
+/* Alto contraste */
+.alto-contraste {
+    background: #000000 !important;
+    color: #ffff00 !important;
+}
+
+.alto-contraste a, 
+.alto-contraste button,
+.alto-contraste .btn-dicas {
+    background-color: #333 !important;
+    color: #ffcc00 !important;
+    border: 1px solid #ffcc00 !important;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #d45500;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Menu */
+nav {
+    background-color: #a03e00;
+    padding: 0.8rem;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #ffcc00;
+    color: #3b2a1f;
+}
+
+/* Main e seções */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+section {
+    margin-bottom: 3rem;
+    background: rgba(255, 245, 220, 0.9);
+    border-radius: 30px;
+    padding: 1.5rem;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #b64900;
+    border-left: 8px solid #ffaa00;
+    padding-left: 1rem;
+    margin-bottom: 1rem;
+}
+
+article {
+    margin-bottom: 1.2rem;
+    padding: 0.8rem;
+}
+
+.destaque {
+    background-color: #ffdd99;
+    padding: 1rem;
+    border-radius: 20px;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 1rem;
+}
+
+/* Minigame */
+.btn-dicas {
+    background-color: #ff8800;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 40px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+.card-dicas {
+    background-color: #fff0cc;
+    border-left: 8px solid #ff9900;
+    padding: 1rem;
+    margin: 15px 0;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.escondido {
+    display: none;
+}
+
+.jogo-area {
+    background-color: #ffefcf;
+    padding: 1.5rem;
+    border-radius: 30px;
+    margin-top: 1rem;
+}
+
+.pergunta-container {
+    background-color: white;
+    padding: 1rem;
+    border-radius: 20px;
+    margin-bottom: 1rem;
+}
+
+.alternativas {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.alternativas button {
+    background-color: #ffcc77;
+    border: none;
+    padding: 10px;
+    border-radius: 40px;
+    cursor: pointer;
+    font-weight: bold;
+    text-align: left;
+    padding-left: 20px;
+}
+
+.alternativas button:hover {
+    background-color: #ffaa33;
+}
+
+.status-jogo {
+    display: flex;
+    justify-content: space-between;
+    background: #ffdd99;
+    padding: 0.8rem;
+    border-radius: 30px;
+    margin: 1rem 0;
+}
+
+.feedback {
+    margin: 1rem 0;
+    padding: 0.8rem;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.lista-conquistas {
+    background: #fff2df;
+    padding: 1rem;
+    border-radius: 20px;
+    margin-top: 1rem;
+}
+
+.lista-conquistas ul {
+    list-style-type: "🏅 ";
+    padding-left: 1.5rem;
+}
+
+/* Rodapé */
+footer {
+    background-color: #3b2a1f;
+    color: #ffdd99;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    main {
+        padding: 1rem;
+    }
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    .acessibilidade {
+        bottom: 10px;
+        right: 10px;
+        padding: 5px 10px;
+    }
+    .status-jogo {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
