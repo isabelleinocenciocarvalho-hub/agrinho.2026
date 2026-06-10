@@ -1,1 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Guardiões de um Futuro Sustentável | Energia Solar no Campo</title>
+    <!-- CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+    <!-- Botão de acessibilidade fixo -->
+    <div class="acessibilidade" id="acessibilidade">
+        <button id="aumentarFonte" aria-label="Aumentar fonte">A+</button>
+        <button id="diminuirFonte" aria-label="Diminuir fonte">A-</button>
+        <button id="altoContraste" aria-label="Ativar alto contraste">🌓 Alto Contraste</button>
+    </div>
+
+    <!-- Cabeçalho -->
+    <header>
+        <h1>☀️ Guardiões de um Futuro Sustentável</h1>
+        <p>Energia solar no campo: economia, consciência e sustentabilidade</p>
+    </header>
+
+    <!-- Menu de navegação -->
+    <nav>
+        <ul>
+            <li><a href="#lobby">Lobby</a></li>
+            <li><a href="#historias">Histórias</a></li>
+            <li><a href="#minigame">Minigame Solar</a></li>
+            <li><a href="#conclusoes">Conclusões</a></li>
+        </ul>
+    </nav>
+
+    <!-- Conteúdo principal -->
+    <main>
+        <!-- SEÇÃO LOBBY -->
+        <section id="lobby">
+            <h2>🌾 Bem-vindo, Guardião!</h2>
+            <article>
+                <p>Você é um <strong>guardião do futuro sustentável</strong>. Sua missão é levar energia solar para as fazendas e ensinar agricultores e moradores da zona rural a economizar energia.</p>
+                <p>Complete as fases do minigame, acumule painéis solares e desbloqueie dicas e conquistas!</p>
+                <div class="destaque">
+                    <p>⚡ Economia de energia + ☀️ Energia solar = 🌱 Agro forte e sustentável</p>
+                </div>
+            </article>
+        </section>
+
+        <!-- SEÇÃO HISTÓRIAS SOBRE O TEMA -->
+        <section id="historias">
+            <h2>📖 Histórias sobre Energia Solar</h2>
+            <article>
+                <h3>A revolução do sol no campo</h3>
+                <p>No interior do Paraná, a família de Dona Isabel instalou painéis solares na fazenda. O resultado? Conta de luz caiu 70% e a produção de leite aumentou porque os equipamentos refrigeradores funcionavam sem preocupação.</p>
+            </article>
+            <article>
+                <h3>O guardião do futuro</h3>
+                <p>João, um jovem agricultor, aprendeu a usar energia solar para bombear água da cisterna. Hoje, ele ensina vizinhos e economiza energia todos os dias.</p>
+            </article>
+        </section>
+
+        <!-- SEÇÃO MINIGAME (Funcionalidade JavaScript) -->
+        <section id="minigame">
+            <h2>🎮 Minigame: Guardião Solar</h2>
+            <p>Responda as perguntas sobre energia solar e acumule painéis solares. Cada acerto = 1 painel. A cada 3 painéis, você desbloqueia uma conquista e uma dica!</p>
+            
+            <!-- Botão de dicas (telefone) -->
+            <button id="botaoDicas" class="btn-dicas">📞 Telefone das Dicas</button>
+            <div id="cardDicas" class="card-dicas escondido">
+                <p>💡 <strong>Dica da missão:</strong> Use a energia solar para aquecer água, iluminar estábulos e fazer cercas elétricas. Economia começa com pequenas ações!</p>
+            </div>
+
+            <!-- Área do jogo -->
+            <div class="jogo-area">
+                <div class="pergunta-container" id="perguntaContainer">
+                    <p id="perguntaTexto">Carregando pergunta...</p>
+                    <div class="alternativas" id="alternativas"></div>
+                </div>
+                <div class="status-jogo">
+                    <p>☀️ Painéis solares coletados: <strong id="pontuacao">0</strong></p>
+                    <p>🏆 Conquistas desbloqueadas: <strong id="conquistas">0</strong></p>
+                </div>
+                <div id="mensagemFeedback" class="feedback"></div>
+                <div id="listaConquistas" class="lista-conquistas">
+                    <h4>🎖️ Suas conquistas:</h4>
+                    <ul id="listaConquistasUl"></ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO CONCLUSÕES -->
+        <section id="conclusoes">
+            <h2>🌍 Conclusão: Agro forte e futuro sustentável</h2>
+            <article>
+                <p>Com a energia solar, o campo pode produzir mais, gastar menos e preservar o meio ambiente. Pequenos guardiões como você fazem a diferença!</p>
+                <p><strong>Lembre-se:</strong> Economizar energia e usar o sol a seu favor é o caminho para um agro forte e sustentável.</p>
+            </article>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>© 2026 - Guardiões de um Futuro Sustentável | Concurso Agrinho 2026</p>
+        <p>Desenhos e conteúdos produzidos pelo estudante | Energia solar no campo</p>
+    </footer>
+
+    <!-- JavaScript externo -->
+    <script src="script.js"></script>
+</body>
+</html>
